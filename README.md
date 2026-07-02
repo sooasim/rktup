@@ -31,7 +31,7 @@
 
 ## 다국어
 
-14개 언어 UI 지원: 한국어 · English · 日本語 · Español · Português · Français · Deutsch · Русский · Tiếng Việt · Bahasa Indonesia · ไทย · العربية · Türkçe · Italiano. 접속 환경(OS 언어)에 맞춰 자동 적용됩니다.
+30개 언어 UI 지원(OS 언어 자동): 한국어 · English · 中文(简体) · 日本語 · Español · Português · Français · Deutsch · Italiano · Русский · Polski · Українська · Nederlands · Čeština · Svenska · Ελληνικά · Română · Magyar · Dansk · Suomi · Norsk · Tiếng Việt · Bahasa Indonesia · ไทย · العربية · فارسی · עברית · हिन्दी · Türkçe · Български.
 
 ## 링크
 
